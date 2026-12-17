@@ -3,7 +3,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 
 import "./Navbar.css";
@@ -57,7 +56,7 @@ export default function Navbar() {
         >
             <div className="nav-links">
                 <Link href={"/"} className="logo-link">
-                    <Image src={"/PG.svg"} alt={"Pokémon Guesser logo"} width={40} height={40} />
+                    <img src={"/PG.svg"} alt={"Pokémon Guesser logo"} width={40} height={40} />
                 </Link>
 
                 {/* Visible for small screens */}

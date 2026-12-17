@@ -2,8 +2,6 @@
 
 import { JSX } from "react";
 
-import Image from "next/image";
-
 import { debugLog } from "@/utils/helpers";
 
 import "./ErrorPage.css";
@@ -28,7 +26,7 @@ export default function ErrorPage({ error, backElement, reset }: IErrorPage) {
                     {reset && <button onClick={reset}>Retry</button>}
                 </div>
             </div>
-            <Image
+            <img
                 className="pikachu"
                 src={"/surprised_pikachu.png"}
                 alt="Image of surprised pikachu"

@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 import { Pokemon } from "pokenode-ts";
 
 import Pokeball from "../../components/Pokeball";
@@ -43,7 +41,7 @@ export default function GameDisplay({
             <div className="game-display-wrapper">
                 <figure className={`game-display ${computedGrayScale}`}>
                     <div className="game-display__image-wrapper">
-                        <Image
+                        <img
                             className="game-display__glow-image"
                             src="glow.svg"
                             alt="Shining glow backdrop for pokemon"
@@ -51,12 +49,12 @@ export default function GameDisplay({
                             height={650}
                         />
                         {pokemonId && !isPokemonLoading && (
-                            <Image
+                            <img
                                 className={`game-display__pokemon-image ${
                                     isRevealed ? "revealed" : ""
                                 }`}
                                 src={image}
-                                alt={"Image of a pokemon silhouette to guess"}
+                                alt="Image of a pokemon silhouette to guess"
                                 width={450}
                                 height={450}
                             />
@@ -77,10 +75,10 @@ export default function GameDisplay({
                             </div>
                         )}
                         {(isWrongGuess || isGameOver) && (
-                            <Image
+                            <img
                                 className="game-display__incorrect"
-                                src={"/incorrect_x.svg"}
-                                alt="X indicating incorrect guess."
+                                src={`/incorrect_x.svg`}
+                                alt={`X indicating incorrect guess.`}
                                 width={300}
                                 height={300}
                             />
