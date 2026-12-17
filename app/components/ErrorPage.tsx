@@ -2,8 +2,6 @@
 
 import { JSX } from "react";
 
-import Image from "next/image";
-
 import { debugLog } from "@/utils/helpers";
 
 import "./ErrorPage.css";
