@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { notFound } from "next/navigation";
 
 import { Pokemon } from "pokenode-ts";
@@ -37,7 +36,7 @@ export default async function PokedexModal({ params }: IPokedexModal) {
             <div className="pokedex-modal">
                 <div className="pokemon-wrapper">
                     <figure className="pokemon-image">
-                        <Image
+                        <img
                             src={image}
                             alt={`Image of ${pokemonName}`}
                             width={400}

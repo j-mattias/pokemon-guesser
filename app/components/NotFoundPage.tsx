@@ -1,6 +1,5 @@
 import { JSX } from "react";
 
-import Image from "next/image";
 
 import "./NotFoundPage.css";
 
@@ -12,7 +11,7 @@ interface INotFound {
 export default function NotFoundPage({ message = "Page not found", backElement }: INotFound) {
     return (
         <div className="not-found">
-            <Image
+            <img
                 className="unown unown-f"
                 src={"/unown_f.png"}
                 alt="Image of unown F"
@@ -24,7 +23,7 @@ export default function NotFoundPage({ message = "Page not found", backElement }
                 <h2 className="not-found__subtitle">{message}</h2>
                 {backElement}
             </div>
-            <Image
+            <img
                 className="unown unown-qm"
                 src={"/unown_qm.png"}
                 alt="Image of unown question mark"

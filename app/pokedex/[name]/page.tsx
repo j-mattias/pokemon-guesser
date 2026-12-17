@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { notFound } from "next/navigation";
 
 import { Pokemon } from "pokenode-ts";
@@ -49,7 +48,7 @@ export default async function PokemonDetailsPage({ params }: IPokemonDetailsPage
                     </ul>
                 </div>
                 <figure className="pokemon-image">
-                    <Image src={image} alt={`Image of ${pokemonName}`} width={500} height={500} />
+                    <img src={image} alt={`Image of ${pokemonName}`} width={500} height={500} />
                 </figure>
             </div>
             <div className="details-wrapper">

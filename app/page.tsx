@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 
 import "./page.css";
 
@@ -7,7 +6,7 @@ export default function Start() {
     return (
         <main className="start spotlight-bg">
             <div className="title-wrapper">
-                <Image
+                <img
                     className="start-logo"
                     src={"/PG.svg"}
                     alt="Pokémon Guesser logo"
@@ -34,7 +33,7 @@ export default function Start() {
                     </Link>
                 </div>
                 <figure className="instructions__fig">
-                    <Image
+                    <img
                         className="instructions__img"
                         src={`/PG_guesser.png`}
                         alt="Image of Pokémon guess game"
@@ -52,7 +51,7 @@ export default function Start() {
                     </Link>
                 </div>
                 <figure className="instructions__fig">
-                    <Image
+                    <img
                         className="instructions__img"
                         src={`/PG_pokedex.png`}
                         alt="Image of Pokédex"
